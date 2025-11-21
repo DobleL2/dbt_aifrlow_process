@@ -1,0 +1,18 @@
+# Apache Airflow
+apache-airflow>=2.7.0
+apache-airflow-providers-docker>=3.7.0
+
+# dbt dependencies
+dbt-core>=1.7.0
+dbt-duckdb>=1.7.0
+
+# Database
+duckdb>=0.9.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+
